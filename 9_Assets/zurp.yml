@@ -1,5 +1,5 @@
 # Fiche produit lue par le site de zUrp SoftWorks pour son catalogue.
-# `poster` et `readmeImage` se lisent depuis ce dossier : le nom du fichier seul, sans préfixe.
+# `poster`, `icon` et `readmeImage` se lisent depuis ce dossier : le nom du fichier seul, sans préfixe.
 name: Starminator
 section: software
 kinds: [software]
@@ -15,6 +15,8 @@ poster: boite-starminator.webp
 posterAlt:
     en: "Retro “STARMINATOR” software box by zUrp SoftWorks, with worn edges, illustrated with a red nebula and a vintage computer"
     fr: "Boîte de logiciel rétro « STARMINATOR » de zUrp SoftWorks, aux bords usés, illustrée d'une nébuleuse rouge et d'un ordinateur ancien"
+# La liste des projets du README de l'organisation montre cette icône à la place de l'affiche.
+icon: icone-starminator.webp
 # L'en-tête du README que génère l'organisation montre cette image à la place de l'affiche ;
 # le site garde l'affiche.
 readmeImage: capture-m42.webp
