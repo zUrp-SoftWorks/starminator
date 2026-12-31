@@ -1,0 +1,20 @@
+# Fiche produit lue par le site de zUrp SoftWorks pour son catalogue.
+# `poster` et `readmeImage` se lisent depuis ce dossier : le nom du fichier seul, sans préfixe.
+name: Starminator
+section: software
+kinds: [software]
+status: wip
+tagline: "I'll be stack."
+# `\u00a0` est une espace insécable : « en minutes ? » reste d'un bloc au retour à la ligne.
+slogan:
+    en: "Still counting in minutes?"
+    fr: "Vous comptez encore en\u00a0minutes\u00a0?"
+category: Blazing fast stacking
+# L'affiche est générée par IA ; son fichier ne porte pas de métadonnées qui le disent.
+poster: boite-starminator.webp
+posterAlt:
+    en: "Retro “STARMINATOR” software box by zUrp SoftWorks, with worn edges, illustrated with a red nebula and a vintage computer"
+    fr: "Boîte de logiciel rétro « STARMINATOR » de zUrp SoftWorks, aux bords usés, illustrée d'une nébuleuse rouge et d'un ordinateur ancien"
+# L'en-tête du README que génère l'organisation montre cette image à la place de l'affiche ;
+# le site garde l'affiche.
+readmeImage: capture-m42.webp
