@@ -11,7 +11,7 @@
 
 <!-- zurp-readme-header:end -->
 
-# starminator
+<h1 align="center"><img src="9_Assets/icone-starminator.webp" alt="" width="48" align="center"> Starminator</h1>
 
 blazing fast stacking
 
