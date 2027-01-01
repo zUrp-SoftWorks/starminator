@@ -11,11 +11,11 @@
 
 <!-- zurp-readme-header:end -->
 
-<h1 align="center"><img src="9_Assets/icone-starminator.webp" alt="" width="48" align="center"> Starminator</h1>
+<h1 align="center"><img src="9_Assets/icone-starminator.webp" alt="" width="48" align="absmiddle"> Starminator</h1>
 
-blazing fast stacking
+<p align="center">blazing fast stacking</p>
 
-Wait for it
+<p align="center">Wait for it</p>
 
 ---
 
